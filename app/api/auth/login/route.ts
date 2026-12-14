@@ -37,6 +37,7 @@ export async function POST(request: Request) {
     }
 
     if (error) {
+      console.error("Login Supabase query error:", error);
       return NextResponse.json({ error: "server_error" }, { status: 500 });
     }
 
